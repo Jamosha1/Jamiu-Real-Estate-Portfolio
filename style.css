@@ -1,0 +1,100 @@
+/* Typography mapping */
+:root{
+  --gold: #d4af37;
+  --accent-blue: #1e90ff;
+  --white: #ffffff;
+  --black: #000000;
+}
+
+/* Font families */
+.font-display { font-family: "Playfair Display", "Montserrat", serif; }
+.font-heading { font-family: "Montserrat", "Poppins", sans-serif; }
+.font-body { font-family: "Poppins", "Roboto", "Raleway", sans-serif; }
+
+/* Generic */
+body.dark {
+  background: #0b0b0b;
+  color: #f7f7f7;
+}
+
+/* Navbar styles */
+#header {
+  background: transparent;
+}
+#header.scrolled {
+  background: rgba(255,255,255,0.98);
+  box-shadow: 0 6px 18px rgba(16,24,40,0.08);
+}
+
+/* Gold hover utility */
+.hover\:text-gold:hover { color: var(--gold) !important; }
+
+/* Buttons styled like shadcn UI */
+.shadcn-btn {
+  border-radius: 12px;
+  min-height: 50px;
+  height: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: 0 .9rem;
+  transition: transform .25s ease, box-shadow .25s ease;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  background: linear-gradient(90deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.shadcn-btn:hover { transform: scale(1.03); box-shadow: 0 10px 30px rgba(0,0,0,0.12); }
+
+/* CTA styles */
+.btn-cta { background: linear-gradient(90deg,var(--accent-blue),var(--gold)); color: white; border: none; }
+.btn-secondary { background: white; color: var(--black); border: 1px solid rgba(0,0,0,0.06); }
+
+/* Inputs like shadcn */
+.shadcn-input {
+  border-radius: 10px;
+  padding: .6rem .75rem;
+  transition: box-shadow .15s ease, transform .15s ease;
+}
+.shadcn-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 6px rgba(30,144,255,0.08);
+  transform: translateY(-1px);
+}
+
+/* Property Card */
+.property-card { min-height: 220px; background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.02)); }
+.property-card .hover-info { border-radius: 0.75rem; }
+
+/* Overlay hover */
+.property-card .overlay { pointer-events: none; }
+
+/* Modal glass */
+.shadcn-modal.glass {
+  background: linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.75));
+  border-radius: 14px;
+  backdrop-filter: blur(6px);
+}
+
+/* AI assistant */
+#aiAssistant button { transition: all .5s ease; }
+#aiAssistant #aiWindow { transition: all .5s ease; }
+
+/* Scroll-to-top */
+#scrollTopBtn { transition: opacity .3s ease, transform .3s ease; }
+
+/* Footer */
+footer { background: linear-gradient(180deg,#000000,#0b0b0b); }
+
+/* Responsive tweaks */
+@media (max-width: 991px){
+  .navbar .nav-link { padding: .6rem 1rem; }
+}
+
+/* Parallax helper */
+#hero-bg { background-attachment: fixed; }
+
+/* Minor helpers */
+.text-muted { color: rgba(0,0,0,0.6); }
+.text-gold { color: var(--gold); }

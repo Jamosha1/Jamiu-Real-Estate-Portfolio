@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jamiu Real Estate Portfolio</title>
+
+  <!-- Google Fonts: Poppins, Montserrat, Raleway, Roboto, Playfair Display -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&family=Raleway:wght@400;600&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Animate.css for fadeInUp / fadeInLeft / etc. -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Tailwind (Play CDN for quick dev) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <meta name="description" content="Jamiu Realty — Find your dream property. Portfolio, testimonials, booking and contact." />
+</head>
+<body class="bg-white text-black transition-colors duration-500">
+
+  <!-- ====== NAVBAR / HEADER ====== -->
+  <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <nav class="navbar navbar-expand-lg navbar-light px-4 py-3">
+      <div class="container-fluid d-flex align-items-center">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+          <img src="logo.svg" alt="Jamiu Realty" width="40" height="40" class="rounded-full shadow-sm" />
+          <span class="font-display text-2xl">Jamiu Realty</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+          <ul class="navbar-nav align-items-center gap-3 me-3">
+            <li class="nav-item"><a class="nav-link nav-scroll hover:text-gold " href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link nav-scroll hover:text-gold " href="#collections">Collections</a></li>
+            <li class="nav-item"><a class="nav-link nav-scroll hover:text-gold " href="#testimonials">Testimonials</a></li>
+            <li class="nav-item"><a class="nav-link nav-scroll hover:text-gold " href="#booking">Booking</a></li>
+            <li class="nav-item"><a class="nav-link nav-scroll hover:text-gold " href="#contact">Contact</a></li>
+          </ul>
+
+          <div class="d-flex align-items-center gap-3">
+            <!-- Theme Toggle -->
+            <button id="themeToggle" class="btn shadcn-btn flex items-center gap-2" aria-label="Toggle theme">
+              <i class="fa-regular fa-moon"></i>
+              <span class="d-none d-md-inline">Theme</span>
+            </button>
+
+            <!-- Call / Booking button -->
+            <a href="#booking" class="btn btn-primary shadcn-btn px-4 py-2 d-none d-lg-inline-flex items-center gap-2">
+              <i class="fa-solid fa-phone"></i>
+              +2349034686135
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section id="home" class="relative h-[85vh] lg:h-[90vh] overflow-hidden" aria-label="Hero">
+    <div id="hero-bg" class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=80');"></div>
+    <div class="absolute inset-0 bg-gradient-to-b from-[#00000055] via-[#00000033] to-[#00000066]"></div>
+
+    <div class="container relative z-20 h-full flex items-center">
+      <div class="row w-full">
+        <div class="col-md-8 col-lg-6 animate__animated animate__fadeInUp">
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-display leading-tight text-white drop-shadow-lg">Find Your Dream Property with <span class="text-gold">Jamiu Realty</span></h1>
+          <p class="mt-4 text-lg md:text-xl text-white/90 font-body">Explore our collections, hear from happy clients, and book your visit today.</p>
+
+          <div class="mt-6 flex gap-4">
+            <a href="#collections" class="btn shadcn-btn btn-cta flex items-center gap-3" role="button">View Collections</a>
+            <a href="#booking" class="btn shadcn-btn btn-secondary flex items-center gap-3" role="button">Book a Visit</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- subtle parallax decor -->
+    <div class="absolute bottom-6 left-6 text-white/60 text-sm">Call us: <a href="tel:+2349034686135" class="text-gold">+2349034686135</a></div>
+  </section>
+
+  <!-- ====== SHOWCASE COLLECTIONS ====== -->
+  <section id="collections" class="py-16">
+    <div class="container">
+      <div class="text-center mb-8">
+        <h2 class="font-heading text-3xl md:text-4xl">Featured Collections</h2>
+        <p class="text-muted mt-2">Luxury, Comfort, and Modern Design — curated for discerning clients.</p>
+      </div>
+
+      <div id="cardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Card Template (repeat) -->
+        <article class="property-card rounded-2xl overflow-hidden shadow-xl relative animate__animated animate__zoomIn">
+          <div class="card-img overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80" alt="Property 1" class="w-full h-56 object-cover transition-transform duration-500 hover:scale-105" />
+            <div class="overlay absolute inset-0 flex items-end p-4" style="background: linear-gradient(180deg,#00000000,#00000088)">
+              <div class="text-white">
+                <h3 class="text-xl font-semibold">Modern Villa</h3>
+                <p class="text-sm">Lekki, Lagos</p>
+              </div>
+            </div>
+            <div class="hover-info absolute inset-0 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300" style="background:#1e90ff44;">
+              <div class="text-center">
+                <div class="text-white text-lg font-bold">₦120,000,000</div>
+                <a href="#" class="btn btn-light mt-2 shadcn-btn">View Details</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="property-card rounded-2xl overflow-hidden shadow-xl relative animate__animated animate__zoomIn">
+          <div class="card-img overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1598928506313-8d1d0f4b6dbd?auto=format&fit=crop&w=1200&q=80" alt="Property 2" class="w-full h-56 object-cover transition-transform duration-500 hover:scale-105" />
+            <div class="overlay absolute inset-0 flex items-end p-4" style="background: linear-gradient(180deg,#00000000,#00000088)">
+              <div class="text-white">
+                <h3 class="text-xl font-semibold">Penthouse Suite</h3>
+                <p class="text-sm">VI, Lagos</p>
+              </div>
+            </div>
+            <div class="hover-info absolute inset-0 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300" style="background:#1e90ff44;">
+              <div class="text-center">
+                <div class="text-white text-lg font-bold">₦220,000,000</div>
+                <a href="#" class="btn btn-light mt-2 shadcn-btn">View Details</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="property-card rounded-2xl overflow-hidden shadow-xl relative animate__animated animate__zoomIn">
+          <div class="card-img overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80" alt="Property 3" class="w-full h-56 object-cover transition-transform duration-500 hover:scale-105" />
+            <div class="overlay absolute inset-0 flex items-end p-4" style="background: linear-gradient(180deg,#00000000,#00000088)">
+              <div class="text-white">
+                <h3 class="text-xl font-semibold">Family House</h3>
+                <p class="text-sm">Ikeja, Lagos</p>
+              </div>
+            </div>
+            <div class="hover-info absolute inset-0 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300" style="background:#1e90ff44;">
+              <div class="text-center">
+                <div class="text-white text-lg font-bold">₦85,000,000</div>
+                <a href="#" class="btn btn-light mt-2 shadcn-btn">View Details</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="property-card rounded-2xl overflow-hidden shadow-xl relative animate__animated animate__zoomIn">
+          <div class="card-img overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1600607683159-0b8ec9a4e7a4?auto=format&fit=crop&w=1200&q=80" alt="Property 4" class="w-full h-56 object-cover transition-transform duration-500 hover:scale-105" />
+            <div class="overlay absolute inset-0 flex items-end p-4" style="background: linear-gradient(180deg,#00000000,#00000088)">
+              <div class="text-white">
+                <h3 class="text-xl font-semibold">Coastal Retreat</h3>
+                <p class="text-sm">Epe, Lagos</p>
+              </div>
+            </div>
+            <div class="hover-info absolute inset-0 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300" style="background:#1e90ff44;">
+              <div class="text-center">
+                <div class="text-white text-lg font-bold">₦150,000,000</div>
+                <a href="#" class="btn btn-light mt-2 shadcn-btn">View Details</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hidden extra cards (Load More) -->
+        <div id="extraCards" class="hidden col-span-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-4">
+          <article class="property-card rounded-2xl overflow-hidden shadow-xl">
+            <img src="https://images.unsplash.com/photo-1572120360610-d971b9b1c0a3?auto=format&fit=crop&w=1200&q=80" alt="Property 5" class="w-full h-56 object-cover" />
+            <div class="p-4">
+              <h3 class="font-semibold">Garden Estate</h3>
+              <p class="text-sm text-muted">Ajah, Lagos • ₦60,000,000</p>
+            </div>
+          </article>
+
+          <article class="property-card rounded-2xl overflow-hidden shadow-xl">
+            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80" alt="Property 6" class="w-full h-56 object-cover" />
+            <div class="p-4">
+              <h3 class="font-semibold">Urban Loft</h3>
+              <p class="text-sm text-muted">Yaba, Lagos • ₦48,000,000</p>
+            </div>
+          </article>
+
+          <article class="property-card rounded-2xl overflow-hidden shadow-xl">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1200&q=80" alt="Property 7" class="w-full h-56 object-cover" />
+            <div class="p-4">
+              <h3 class="font-semibold">Minimalist Home</h3>
+              <p class="text-sm text-muted">Surulere, Lagos • ₦35,000,000</p>
+            </div>
+          </article>
+
+          <article class="property-card rounded-2xl overflow-hidden shadow-xl">
+            <img src="https://images.unsplash.com/photo-1600607682059-8f35a6a3f9e3?auto=format&fit=crop&w=1200&q=80" alt="Property 8" class="w-full h-56 object-cover" />
+            <div class="p-4">
+              <h3 class="font-semibold">Lakefront Villa</h3>
+              <p class="text-sm text-muted">Ikoyi, Lagos • ₦320,000,000</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="text-center mt-8">
+        <button id="loadMoreBtn" class="btn shadcn-btn px-6 py-3">Load More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TESTIMONIALS ====== -->
+  <section id="testimonials" class="py-16 bg-gradient-to-r from-white to-[#f8fafc]">
+    <div class="container">
+      <div class="text-center mb-8">
+        <h2 class="font-heading text-3xl md:text-4xl">What Our Clients Say</h2>
+        <p class="mt-2 text-muted">Real feedback from real clients</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="p-6 rounded-2xl shadow-xl bg-white/60 backdrop-blur-md">
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client 1" class="rounded-full w-16 h-16 object-cover" />
+                    <div>
+                      <div class="font-semibold">Aisha Bello</div>
+                      <div class="text-xs text-muted">⭐⭐⭐⭐⭐</div>
+                    </div>
+                  </div>
+                  <p class="mb-0">"Jamiu Realty made finding our home effortless — professional team and beautiful properties."</p>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="p-6 rounded-2xl shadow-xl bg-white/60 backdrop-blur-md">
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client 2" class="rounded-full w-16 h-16 object-cover" />
+                    <div>
+                      <div class="font-semibold">Chinedu Okafor</div>
+                      <div class="text-xs text-muted">⭐⭐⭐⭐</div>
+                    </div>
+                  </div>
+                  <p class="mb-0">"Great service and transparent pricing. Highly recommended."</p>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="p-6 rounded-2xl shadow-xl bg-white/60 backdrop-blur-md">
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Client 3" class="rounded-full w-16 h-16 object-cover" />
+                    <div>
+                      <div class="font-semibold">Ngozi U.</div>
+                      <div class="text-xs text-muted">⭐⭐⭐⭐⭐</div>
+                    </div>
+                  </div>
+                  <p class="mb-0">"Booked a viewing and got immediate support — the best in Lagos!"</p>
+                </div>
+              </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== BOOKING / CONTACT FORM & GOOGLE MAP ====== -->
+  <section id="booking" class="py-16">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6 animate__animated animate__fadeInRight">
+          <h2 class="font-heading text-3xl">Book a Property Visit or Consultation</h2>
+          <p class="text-muted">Fill out the form below and our team will reach you on <strong class="text-gold">+2349034686135</strong>.</p>
+
+          <form id="bookingForm" class="mt-6 space-y-3 bg-white/60 p-4 rounded-2xl shadow-lg">
+            <div class="row g-2">
+              <div class="col-md-6">
+                <label class="form-label">Full Name</label>
+                <input type="text" id="fullName" class="form-control shadcn-input" placeholder="John Doe" required />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input type="email" id="email" class="form-control shadcn-input" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="row g-2 mt-2">
+              <div class="col-md-6">
+                <label class="form-label">Phone</label>
+                <input type="tel" id="phone" class="form-control shadcn-input" placeholder="+2349034686135" required />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Property Type</label>
+                <select id="propType" class="form-select shadcn-input" required>
+                  <option value="">Choose...</option>
+                  <option>Villa</option>
+                  <option>Penthhouse</option>
+                  <option>House</option>
+                  <option>Apartment</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row g-2 mt-2">
+              <div class="col-md-6">
+                <label class="form-label">Preferred Date</label>
+                <input type="date" id="date" class="form-control shadcn-input" required />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Message</label>
+                <input type="text" id="message" class="form-control shadcn-input" placeholder="Any special requests" />
+              </div>
+            </div>
+
+            <div class="mt-3">
+              <button type="submit" class="btn shadcn-btn btn-cta w-full py-3">Send Request</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="col-lg-6 animate__animated animate__fadeInLeft">
+          <div class="h-full rounded-2xl overflow-hidden shadow-lg border border-white/20">
+            <!-- Responsive Google Map -->
+            <iframe id="googleMap" class="w-full h-96 border-0" loading="lazy"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.5178736236615!2d3.3961043153114163!3d6.453062995290389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf5ff3b0bb7eb%3A0x9f9b2db8e01f9d39!2sLagos%20Island!5e0!3m2!1sen!2sng!4v1708790000000!5m2!1sen!2sng">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT (Footer anchor) ====== -->
+  <section id="contact" class="py-12 bg-[#f7fafc]">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h3>Contact Info</h3>
+          <p>Phone: <a href="tel:+2349034686135" class="text-gold">+2349034686135</a></p>
+          <p>Email: <a href="mailto:info@jamiurealty.com">info@jamiurealty.com</a></p>
+          <p>Address: 12 Marina Avenue, Lagos, Nigeria</p>
+        </div>
+        <div class="col-md-6">
+          <h3>Get in touch</h3>
+          <p>Prefer to call? We're available Mon-Fri 9am-6pm.</p>
+          <a href="#booking" class="btn shadcn-btn btn-cta">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="bg-black text-white py-8">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5 class="font-heading">About Us</h5>
+          <p class="text-muted">Jamiu Realty curates the finest properties in Lagos and beyond — modern, elegant, trusted.</p>
+        </div>
+
+        <div class="col-md-2 mb-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a class="text-white/80 hover:text-gold" href="#collections">Collections</a></li>
+            <li><a class="text-white/80 hover:text-gold" href="#testimonials">Testimonials</a></li>
+            <li><a class="text-white/80 hover:text-gold" href="#booking">Booking</a></li>
+            <li><a class="text-white/80 hover:text-gold" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6>Contact</h6>
+          <p class="mb-1"><i class="fa-solid fa-phone me-2"></i> +2349034686135</p>
+          <p class="mb-1"><i class="fa-solid fa-envelope me-2"></i> info@jamiurealty.com</p>
+          <p class="mb-1"><i class="fa-solid fa-map-marker-alt me-2"></i> 12 Marina Avenue, Lagos</p>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6>Newsletter</h6>
+          <form id="newsletterForm" class="d-flex gap-2">
+            <input id="newsletterEmail" type="email" class="form-control shadcn-input" placeholder="Your email" required />
+            <button class="btn shadcn-btn btn-subscribe" type="submit">Subscribe</button>
+          </form>
+
+          <div class="mt-3 flex gap-2">
+            <a class="text-white p-2 rounded hover:text-gold" href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a class="text-white p-2 rounded hover:text-gold" href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a class="text-white p-2 rounded hover:text-gold" href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4 text-white/70">
+        &copy; <span id="year"></span> Jamiu Realty. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== SCROLL TO TOP ====== -->
+  <button id="scrollTopBtn" class="fixed bottom-6 left-6 z-50 bg-white text-black p-3 rounded-full shadow-lg hidden" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ====== AI ASSISTANT (Floating) ====== -->
+  <div id="aiAssistant" class="fixed bottom-6 right-6 z-60 flex flex-col items-end">
+    <button id="aiToggle" class="w-14 h-14 rounded-full bg-gradient-to-tr from-[#1e90ff] to-[#d4af37] text-white shadow-2xl flex items-center justify-center animate__animated animate__fadeIn" title="Ask AI">
+      <i class="fa-solid fa-robot"></i>
+      <span class="sr-only">Ask AI</span>
+    </button>
+
+    <div id="aiWindow" class="hidden mt-3 w-80 md:w-96 bg-white/60 backdrop-blur-md rounded-2xl shadow-2xl p-3">
+      <div class="flex items-center justify-between mb-2">
+        <div class="font-semibold">Jamiu AI Assistant</div>
+        <div class="flex items-center gap-2">
+          <button id="minimizeAI" class="text-sm px-2 py-1">_</button>
+          <button id="closeAI" class="text-sm px-2 py-1">✕</button>
+        </div>
+      </div>
+
+      <div id="aiMessages" class="h-48 overflow-auto mb-2 space-y-2">
+        <div class="text-sm text-muted">Hi! Ask me about properties, booking, or general info. (Demo responses)</div>
+      </div>
+
+      <form id="aiForm" class="flex gap-2">
+        <input id="aiInput" type="text" class="form-control shadcn-input" placeholder="Type a question..." />
+        <button type="submit" class="btn shadcn-btn">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ====== Success Modal (Bootstrap) ====== -->
+  <div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content shadcn-modal glass">
+        <div class="modal-header border-0">
+          <h5 class="modal-title">Request Sent</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Your request has been sent! Our team will contact you at <strong>+2349034686135</strong>.</p>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn shadcn-btn" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== SCRIPTS ====== -->
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
